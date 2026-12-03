@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.socialworkeracrossborders.co.uk"),
+  metadataBase: new URL("https://www.socialworkacrossborders.org.uk"),
   title: {
     default: "Social Work Across Borders | Global Social Work & Transformation",
     template: "%s | Social Work Across Borders",
