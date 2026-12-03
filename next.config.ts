@@ -18,7 +18,7 @@ const nextConfig: NextConfig = {
             value: 'nathanael-blog-system-44yf.vercel.app',
           },
         ],
-        destination: 'https://www.socialworkeracrossborders.co.uk/:path*',
+        destination: 'https://www.socialworkacrossborders.org.uk/:path*',
         permanent: true, // Triggers HTTP 301 status code required by Search Console
       },
     ];

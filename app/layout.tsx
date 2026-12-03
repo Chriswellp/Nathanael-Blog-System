@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Social Work Across Borders | Global Social Work & Transformation",
     description:
       "Empowering social workers through knowledge, preparation and support to thrive across borders and improve outcomes for children and families.",
-    url: "https://www.socialworkeracrossborders.co.uk",
+    url: "https://www.socialworkacrossborders.org.uk",
     siteName: "Social Work Across Borders",
     images: [
       {
@@ -79,8 +79,8 @@ export default function RootLayout({
     "@type": "Organization",
     name: "Social Work Across Borders",
     alternateName: ["SWAB", "Social Worker Across Borders"],
-    url: "https://www.socialworkeracrossborders.co.uk",
-    logo: "https://www.socialworkeracrossborders.co.uk/icon.png", // Helps Google associate your logo with search results
+    url: "https://www.socialworkacrossborders.org.uk",
+    logo: "https://www.socialworkacrossborders.org.uk/icon.png", // Helps Google associate your logo with search results
     founder: {
       "@type": "Person",
       name: "Nathanael Maradza",
