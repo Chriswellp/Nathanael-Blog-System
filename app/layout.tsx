@@ -94,6 +94,19 @@ export default function RootLayout({
       "Empowering social workers through knowledge, preparation and support to thrive across borders and improve outcomes for children and families.",
    };
 
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Social Work Across Borders",
+    alternateName: "SWAB",
+    url: "https://www.socialworkacrossborders.org.uk/",
+    publisher: {
+      "@type": "Organization",
+      name: "Social Work Across Borders",
+      url: "https://www.socialworkacrossborders.org.uk/",
+    },
+  };
+  
   return (
     <html
       lang="en"
@@ -108,6 +121,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
+        {/* JSON-LD Website Schema */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
+
       </head>
       <body className="min-h-full flex flex-col bg-slate-950 text-slate-100 selection:bg-amber-400 selection:text-slate-950">
         <ErrorSuppressor />
